@@ -557,15 +557,15 @@ export default function RegistrationPage() {
 								<div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
 									<div className="p-4 bg-gray-50 rounded-lg">
 										<h3 className="font-semibold text-gray-800 mb-2">Bank Name</h3>
-										<p className="text-lg font-medium">Nepal Investment Mega Bank Ltd.</p>
+										<p className="text-lg font-medium">Nepal Investment Mega Bank</p>
 									</div>
 									<div className="p-4 bg-gray-50 rounded-lg">
 										<h3 className="font-semibold text-gray-800 mb-2">Account Name</h3>
-										<p className="text-lg font-medium">TBA</p>
+										<p className="text-lg font-medium">KU - School of Engineering</p>
 									</div>
 									<div className="p-4 bg-gray-50 rounded-lg">
 										<h3 className="font-semibold text-gray-800 mb-2">Account Number</h3>
-										<p className="text-lg font-medium">TBA</p>
+										<p className="text-lg font-medium">00501030255547</p>
 									</div>
 								</div>
 								<div className="mt-4 p-3 bg-yellow-50 border border-yellow-200 rounded-lg">
