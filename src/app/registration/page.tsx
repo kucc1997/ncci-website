@@ -654,11 +654,11 @@ export default function RegistrationPage() {
 							</li>
 							<li className="flex items-center gap-2">
 								<Clock className="h-4 w-4 text-orange-600" />
-								<span>Late Registration: December 13th - 18th, 2026 (Midnight NPT)</span>
+								<span>Late Registration: December 13th - 17th, 2026 (Midnight NPT)</span>
 							</li>
 							<li className="flex items-center gap-2">
 								<AlertCircle className="h-4 w-4 text-red-600" />
-								<span>Registration closes: December 18th, 2026 (Midnight NPT)</span>
+								<span>Registration closes: December 17th, 2026 (Midnight NPT)</span>
 							</li>
 						</ul>
 					</div>

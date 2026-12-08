@@ -171,7 +171,7 @@ export default function TimelinePage() {
 								<CardContent>
 									<div className="flex items-center gap-2 text-gray-600 mb-2">
 										<Calendar1 className="h-4 w-4" />
-										<span>10<sup>th</sup> December, 2026 11:59 PM NPT</span>
+										<span>12<sup>th</sup> December, 2026 11:59 PM NPT</span>
 									</div>
 									<p className="text-gray-700">
 										The early registration for all the participants as well as
@@ -194,7 +194,7 @@ export default function TimelinePage() {
 								<CardContent>
 									<div className="flex items-center gap-2 text-gray-600 mb-2">
 										<Calendar1 className="h-4 w-4" />
-										<span>14<sup>th</sup> December, 2026 11:59 PM NPT</span>
+										<span>17<sup>th</sup> December, 2026 11:59 PM NPT</span>
 									</div>
 									<p className="text-gray-700">
 										Final chance to register—secure your spot before the deadline!
