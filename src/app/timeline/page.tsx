@@ -31,7 +31,7 @@ export default function TimelinePage() {
 								<CardHeader className="pb-2">
 									<div className="flex justify-between items-start">
 										<div>
-											<CardTitle>Paper Submission</CardTitle>
+											<CardTitle>Paper Submission - Closed</CardTitle>
 										</div>
 										<Badge className="bg-gray-200 text-gray-800 hover:bg-gray-300">
 											Paper Submission
@@ -41,7 +41,7 @@ export default function TimelinePage() {
 								<CardContent>
 									<div className="flex items-center gap-2 text-gray-600 mb-2">
 										<Calendar1 className="h-4 w-4" />
-										<span>29<sup>th</sup> August, 2026 -<s>30<sup>th</sup> October, 2026</s> Eextended: 15 <sup>th</sup> November, 2026 </span>
+										<span>29<sup>th</sup> August, 2026 - 15 <sup>th</sup> November, 2026 </span>
 									</div>
 									<p className="text-gray-700">
 										Submit your paper following the details mentioned in {" "}
@@ -57,7 +57,7 @@ export default function TimelinePage() {
 								<CardHeader className="pb-2">
 									<div className="flex justify-between items-start">
 										<div>
-											<CardTitle>Paper Acknowledge Notice</CardTitle>
+											<CardTitle>Paper Acknowledge Notice - Completed</CardTitle>
 										</div>
 										<Badge className="bg-purple-100 text-purple-800 hover:bg-purple-200">
 											Paper
@@ -83,7 +83,7 @@ export default function TimelinePage() {
 								<CardHeader className="pb-2">
 									<div className="flex justify-between items-start">
 										<div>
-											<CardTitle>Review Period</CardTitle>
+											<CardTitle>Review Period - Completed</CardTitle>
 										</div>
 										<Badge className="bg-purple-100 text-purple-800 hover:bg-purple-200">
 											Paper
@@ -109,7 +109,7 @@ export default function TimelinePage() {
 								<CardHeader className="pb-2">
 									<div className="flex justify-between items-start">
 										<div>
-											<CardTitle>Notice of Acceptance</CardTitle>
+											<CardTitle>Notice of Acceptance - Completed</CardTitle>
 										</div>
 										<Badge className="bg-purple-100 text-purple-800 hover:bg-purple-200">
 											Paper
@@ -135,7 +135,7 @@ export default function TimelinePage() {
 								<CardHeader className="pb-2">
 									<div className="flex justify-between items-start">
 										<div>
-											<CardTitle>Camera-Ready Submission Deadline</CardTitle>
+											<CardTitle>Camera-Ready Submission Deadline - Completed</CardTitle>
 										</div>
 										<Badge className="bg-purple-100 text-purple-800 hover:bg-purple-200">
 											Paper

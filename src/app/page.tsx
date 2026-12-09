@@ -37,8 +37,9 @@ export default function Home() {
             Exploring the Future of Technology and Innovation
           </p>
           <p className="text-xl md:text-2xl text-white/90 mb-8">
-            Last Date of Paper Submission: 15<sup>th</sup> November, 2026<br/>
-            21<sup>st</sup> December, 2026, Monday<br/>
+            Early Bird Deadline: 12<sup>th</sup> December, 2026<br/>
+            Registration Closes: December 17<sup>th</sup>, 2026 (Midnight NPT)<br/>
+            Conference Date: December 21<sup>st</sup>, 2026, Monday<br/>
             <span>Kathmandu University, Dhulikhel, Kavre</span>
           </p>
           <div className="flex flex-wrap justify-center gap-4">
