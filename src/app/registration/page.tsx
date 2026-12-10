@@ -276,7 +276,7 @@ export default function RegistrationPage() {
 							</li>
 						</ul>
 						<div className="mt-4 text-center">
-							<div className="text-2xl font-bold text-[var(--bg-accent2)]">NPR 3,000</div>
+							<div className="text-2xl font-bold text-[var(--bg-accent2)]">NPR 3,500</div>
 							<div className="text-sm text-gray-600">Base + Kit</div>
 						</div>
 					</CardContent>
