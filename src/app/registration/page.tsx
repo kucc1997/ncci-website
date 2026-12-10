@@ -37,10 +37,9 @@ export default function RegistrationPage() {
 	const [registrationId, setRegistrationId] = useState("")
 	const [isSubmitting, setIsSubmitting] = useState(false)
 
-	// Check if early registration (before August 15th midnight NPT)
 	const isEarlyRegistration = useMemo(() => {
 		const now = new Date()
-		const deadline = new Date("2026-08-16T00:00:00")
+		const deadline = new Date("2026-12-12T00:00:00")
 		return now < deadline
 	}, [])
 
@@ -231,8 +230,8 @@ export default function RegistrationPage() {
 						<Clock className={`h-5 w-5 ${isEarlyRegistration ? "text-green-600" : "text-orange-600"}`} />
 						<span className={`font-medium ${isEarlyRegistration ? "text-green-800" : "text-orange-800"}`}>
 							{isEarlyRegistration
-								? "Early Registration Available until August 15th, 2026 (Midnight NPT)"
-								: "Late Registration Period - Deadline: August 21st, 2026 (Midnight NPT)"}
+								? "Early Registration Available until December 12th, 2026 (Midnight NPT)"
+								: "Late Registration Period - Deadline: December 17th, 2026 (Midnight NPT)"}
 						</span>
 					</div>
 				</div>
@@ -684,14 +683,6 @@ export default function RegistrationPage() {
 						</ul>
 					</div>
 
-					{/* <div>
-						<h3 className="font-semibold mb-3">Cancellation Policy</h3>
-						<ul className="space-y-1 text-sm">
-							<li>• Before July 24, 2026: Full refund minus processing fee</li>
-							<li>• July 25 - August 10, 2026: 50% refund</li>
-							<li>• After August 10, 2026: No refund</li>
-						</ul>
-					</div> */}
 				</div>
 			</div>
 		</div>
