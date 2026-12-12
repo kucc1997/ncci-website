@@ -560,7 +560,7 @@ export default function RegistrationPage() {
 									</div>
 									<div className="p-4 bg-gray-50 rounded-lg">
 										<h3 className="font-semibold text-gray-800 mb-2">Account Name</h3>
-										<p className="text-lg font-medium">KU - School of Engineering</p>
+										<p className="text-lg font-medium">KU-School of Engineering</p>
 									</div>
 									<div className="p-4 bg-gray-50 rounded-lg">
 										<h3 className="font-semibold text-gray-800 mb-2">Account Number</h3>
