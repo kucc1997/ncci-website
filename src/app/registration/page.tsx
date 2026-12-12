@@ -39,7 +39,7 @@ export default function RegistrationPage() {
 
 	const isEarlyRegistration = useMemo(() => {
 		const now = new Date()
-		const deadline = new Date("2026-12-12T00:00:00")
+		const deadline = new Date("2026-12-12T23:59:59")
 		return now < deadline
 	}, [])
 
